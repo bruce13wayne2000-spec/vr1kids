@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Basic VR Scene</title>
+  <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene vr-mode-ui="enabled: true">
+    <!-- Sky background -->
+    <a-sky color="#87CEEB"></a-sky>
+
+    <!-- Ground -->
+    <a-plane position="0 0 0" rotation="-90 0 0" width="20" height="20" color="#4CAF50"></a-plane>
+
+    <!-- Simple 3D Objects to look around at -->
+    <a-box position="-2 0.75 -4" rotation="0 45 0" color="#FF5722"></a-box>
+    <a-sphere position="0 1.25 -5" radius="1.25" color="#2196F3"></a-sphere>
+    <a-cylinder position="2 1 -4" radius="0.5" height="2" color="#FFC107"></a-cylinder>
+
+    <!-- Welcome Text -->
+    <a-text value="Look around in VR!" position="0 3.2 -4" align="center" color="#222222" width="6"></a-text>
+
+    <!-- Camera (moves when you tilt your phone) -->
+    <a-entity position="0 1.6 0">
+      <a-camera look-controls></a-camera>
+    </a-entity>
+  </a-scene>
+</body>
+</html>
